@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23c8412b%27/%3E%3Cpath d=%27M7 15h18l-2 10H9z%27 fill=%27%23ffc24b%27/%3E%3C/svg%3E"><title>Juegos para tótems y eventos</title>
+<meta name="description" content="Juego de 40 segundos para tótems y pantallas táctiles con la marca de tu cliente. Funciona sin internet, entrega códigos de premio y registra participantes. Pruébalo con tu marca.">
+<meta property="og:title" content="Juegos con marca para tótems y eventos"><meta property="og:description" content="Escribe una marca, elige los colores y juega."><meta property="og:image" content="https://tradingfullmodeon.github.io/kitbench-portfolio/eventos/portada.jpg"><link rel="canonical" href="https://tradingfullmodeon.github.io/kitbench-portfolio/eventos/">
+<style>
+:root{--c1:#c8412b;--c2:#ffc24b;--on1:#fff;--on2:#1b1420;color-scheme:light}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.55 Nunito,"Segoe UI",system-ui,sans-serif;color:#1d1a22;background:#fff;overflow-x:clip}
+.b{padding:clamp(32px,5vw,72px) max(5vw,18px)}.w{max-width:1180px;margin:auto}
+h1,h2{font-weight:900;line-height:1.05;margin:0;letter-spacing:-.01em;text-wrap:balance}h1{font-size:clamp(34px,4.6vw,60px)}h2{font-size:clamp(27px,3.2vw,40px)}h3{font-size:20px;margin:0 0 4px;line-height:1.2}p{margin:0;max-width:62ch}
+#top{background:var(--c1);color:var(--on1);transition:background .3s}#top .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,auto);gap:clamp(28px,5vw,84px);align-items:center}#top p{margin-top:16px;font-size:19px}
+form{margin-top:26px;background:#fff;color:#1d1a22;border-radius:14px;padding:18px;display:grid;gap:14px;max-width:560px}
+label,legend{font-weight:800;font-size:15px}fieldset{border:0;padding:0;margin:0}.r{display:flex;gap:10px;flex-wrap:wrap}.r>label{flex:1 1 130px}
+input{font:inherit;width:100%;min-height:46px;border:2px solid #cfd3da;border-radius:9px;padding:6px 11px;background:#fff;color:inherit;margin-top:4px}input[type=color]{padding:4px;cursor:pointer}input[type=file]{padding:9px;font-size:15px}
+button,.bt{font-family:inherit;font-weight:800;font-size:16px;line-height:1.2;min-height:46px;border:2px solid #cfd3da;border-radius:9px;background:#fff;color:#1d1a22;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}button[aria-pressed=true]{border-color:#1d1a22;background:#1d1a22;color:#fff}.pr{background:var(--c2);border-color:var(--c2);color:var(--on2)}
+:focus-visible{outline:3px solid #1d1a22;outline-offset:3px}
+.tot{justify-self:center}.pan{height:min(74vh,760px);aspect-ratio:9/16;background:#15131a;border-radius:18px;padding:12px;box-shadow:0 24px 50px #0005}iframe{width:100%;height:100%;border:0;border-radius:9px;display:block;background:#333}.pie{height:46px;width:34%;margin:auto;background:#15131a}.bas{height:14px;width:78%;margin:auto;background:#15131a;border-radius:9px 9px 0 0}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;margin-top:30px}
+#pre{background:var(--c2);color:var(--on2)}.t{width:100%;border-collapse:collapse;margin-top:26px;background:#fff;color:#1d1a22;border-radius:12px;overflow:hidden}.t td,.t th{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid #e3e5ea}.t tr:last-child>*{border:0}.t b{font-size:24px;white-space:nowrap}
+dl{margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}dt{font-weight:900;font-size:19px}dd{margin:4px 0 0}
+#fin{background:#1d1a22;color:#fff}#fin a{color:#fff}small{font-size:14px;opacity:.85;display:block;margin-top:14px;max-width:70ch}#av{min-height:1.5em;font-weight:700;font-size:15px}
+@media(max-width:860px){#top .w{grid-template-columns:minmax(0,1fr)}.pan{height:auto;width:min(78vw,330px)}.g,dl{grid-template-columns:minmax(0,1fr)}.t tr{display:block;padding:12px 0;border-bottom:1px solid #e3e5ea}.t td,.t th{display:block;border:0;padding:3px 16px}}
+@media(min-width:861px) and (max-width:1100px){.g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="b" id="top"><div class="w"><div><h1>Un juego con la marca de tu cliente, listo para el tótem</h1><p>Escribe una marca, elige los colores y juégalo aquí mismo. Es el mismo juego que corre en el evento, sin internet.</p>
+<form id="f"><fieldset><legend>Empieza con un rubro</legend><div class="r" id="mar" style="margin-top:6px"><button type="button" data-m="cafe" aria-pressed="true">Café</button><button type="button" data-m="banco" aria-pressed="false">Banco</button><button type="button" data-m="bebida" aria-pressed="false">Bebida</button></div></fieldset>
+<label for="n">Nombre de la marca<input id="n" maxlength="22" autocomplete="off" placeholder="Escribe la marca"></label>
+<div class="r"><label for="c1">Color principal<input id="c1" type="color" value="#c8412b"></label><label for="c2">Color de apoyo<input id="c2" type="color" value="#ffc24b"></label><label for="lg">Logo (opcional)<input id="lg" type="file" accept="image/png,image/jpeg,image/webp"></label></div>
+<div class="r"><a class="bt pr" id="abre" href="juego.html" target="_blank" rel="noopener">Jugar en pantalla completa</a><button type="button" id="copia">Copiar enlace con esta marca</button></div><div id="av" role="status">Las tres marcas de muestra son inventadas.</div></form></div>
+<div class="tot"><div class="pan"><iframe id="j" title="Juego de muestra en un tótem" src="juego.html?marca=cafe&mudo" allow="autoplay"></iframe></div><div class="pie"></div><div class="bas"></div></div></div></header>
+<section class="b"><div class="w"><h2>Lo que recibes</h2><div class="g">
+<div><h3>Una partida de 40 segundos</h3><p>Se entiende sin explicación: mueves el canasto, atrapas los productos y esquivas lo que resta. La fila avanza rápido.</p></div>
+<div><h3>Un solo archivo, sin internet</h3><p>Pesa menos de 1 MB. Se copia en un pendrive, se abre en el navegador del equipo y queda funcionando.</p></div>
+<div><h3>Premios con código</h3><p>Tres niveles según el puntaje. El juego muestra un código para que el equipo del stand entregue el premio.</p></div>
+<div><h3>Registro de participantes</h3><p>Iniciales y correo opcional, con casilla de consentimiento. Los datos quedan en el equipo y se descargan en una planilla.</p></div>
+<div><h3>Tótem, pantalla o celular</h3><p>Se adapta a formato vertical y horizontal. Trae su propio teclado en pantalla y vuelve solo al inicio cuando nadie juega.</p></div>
+<div><h3>Español e inglés</h3><p>El visitante cambia el idioma con un toque. Los textos y los premios se escriben a tu medida.</p></div></div></div></section>
+<section class="b" id="pre"><div class="w"><h2>Valores para empresas de eventos</h2>
+<table class="t"><tr><th scope="row"><h3>Este juego con la marca</h3>Logo, colores, textos y premios de tu cliente</th><td><b>$250.000</b></td><td>3 días hábiles desde que recibimos el logo</td></tr>
+<tr><th scope="row"><h3>Con sus productos en 3D</h3>Lo anterior, más tres productos del cliente modelados</th><td><b>$390.000</b></td><td>5 días hábiles</td></tr>
+<tr><th scope="row"><h3>Un juego nuevo</h3>Otra mecánica, pensada para la campaña</th><td><b>desde $790.000</b></td><td>10 a 15 días hábiles</td></tr></table>
+<small>Valores netos en pesos chilenos, por evento o campaña. Puedes usarlo en todos los tótems de esa campaña y venderlo con tu propio nombre. Incluye una ronda de cambios.</small></div></section>
+<section class="b"><div class="w"><h2>Preguntas frecuentes</h2><dl>
+<div><dt>¿Correrá bien en mis equipos?</dt><dd>Abre esta página en el tótem y juega una partida. Si aquí se ve fluido, en el evento también. Lo probamos en Chrome para Windows; si tu equipo es distinto, haz la prueba antes de comprar.</dd></div>
+<div><dt>¿Quién se queda con los datos?</dt><dd>Tú o tu cliente. El juego no envía nada a ningún servidor: guarda los registros en el equipo, y desde el panel los descargas o los borras.</dd></div>
+<div><dt>¿Cómo entro al panel?</dt><dd>En la pantalla de inicio, mantén presionado el logo dos segundos. Ahí ves partidas y registros, y descargas la planilla.</dd></div>
+<div><dt>¿Puedo cambiar los premios?</dt><dd>Sí. Tú defines los tres premios y el puntaje de cada uno, para ajustar cuántos se entregan por día.</dd></div></dl></div></section>
+<footer class="b" id="fin"><div class="w"><h2>¿Tienes un evento con fecha?</h2><p style="margin-top:14px">Responde el mensaje con que te llegó este enlace y cuéntanos la marca, la fecha y cuántas pantallas son. Te devolvemos una versión con el logo para que la muestres a tu cliente.</p><small>Hecho en Chile por <a href="../">Kitbench</a>, con herramientas de IA (Claude) y probado antes de cada entrega. Letras Chango y Nunito, y three.js, con licencias libres.</small></div></footer>
+<script>{
+const $=i=>document.getElementById(i),B={cafe:['#c8412b','#ffc24b'],banco:['#1f5fe0','#ffd23a'],bebida:['#e0265f','#ffd21f']};let m='cafe',logo=null,tm;
+const lum=h=>{const v=[1,3,5].map(i=>{const c=parseInt(h.slice(i,i+2),16)/255;return c<=.04045?c/12.92:((c+.055)/1.055)**2.4});return .2126*v[0]+.7152*v[1]+.0722*v[2]},on=h=>lum(h)>.36?'#1b1420':'#ffffff';
+const par=()=>{const q=new URLSearchParams({marca:m});if($('n').value.trim())q.set('n',$('n').value.trim());if($('c1').value!==B[m][0])q.set('c1',$('c1').value.slice(1));if($('c2').value!==B[m][1])q.set('c2',$('c2').value.slice(1));return q};
+const pinta=()=>{const r=document.documentElement.style;r.setProperty('--c1',$('c1').value);r.setProperty('--c2',$('c2').value);r.setProperty('--on1',on($('c1').value));r.setProperty('--on2',on($('c2').value))};
+const manda=()=>logo&&$('j').contentWindow.postMessage({logo},location.origin==='null'?'*':location.origin);
+const va=()=>{pinta();const q=par();$('abre').href='juego.html?'+q;q.set('mudo','');clearTimeout(tm);tm=setTimeout(()=>{$('j').src='juego.html?'+q},450)};
+$('j').addEventListener('load',()=>setTimeout(manda,300));for(const i of['n','c1','c2'])$(i).addEventListener('input',va);$('f').addEventListener('submit',e=>e.preventDefault());
+for(const b of $('mar').children)b.onclick=()=>{m=b.dataset.m;for(const x of $('mar').children)x.setAttribute('aria-pressed',x===b);$('c1').value=B[m][0];$('c2').value=B[m][1];va()};
+$('lg').onchange=()=>{const a=$('lg').files[0];if(!a)return;if(a.size>3e6){$('av').textContent='El logo pesa más de 3 MB. Prueba con una imagen más liviana.';return}const r=new FileReader();r.onload=()=>{logo=r.result;manda();$('av').textContent='Logo puesto. Se ve en esta página y no se sube a ningún servidor.'};r.readAsDataURL(a)};
+$('copia').onclick=async()=>{const u=new URL('juego.html?'+par(),location.href).href;try{await navigator.clipboard.writeText(u);$('av').textContent='Enlace copiado. El logo subido no viaja en el enlace.'}catch(e){$('av').textContent=u}};
+const q=new URLSearchParams(location.search);if(B[q.get('marca')])m=q.get('marca');for(const x of $('mar').children)x.setAttribute('aria-pressed',x.dataset.m===m);$('c1').value=/^[0-9a-f]{6}$/i.test(q.get('c1')||'')?'#'+q.get('c1'):B[m][0];$('c2').value=/^[0-9a-f]{6}$/i.test(q.get('c2')||'')?'#'+q.get('c2'):B[m][1];if(q.get('n'))$('n').value=q.get('n').slice(0,22);if(location.search)va();else pinta();
+}</script></body></html>
